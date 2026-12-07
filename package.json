@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-batch-delete",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "批量删除 DeepSeek Harness 侧边栏会话，带确认弹窗与 5 秒恢复窗口 | Batch delete sessions in the DeepSeek Harness sidebar with a confirm dialog and 5-second restore window.",
   "author": "sxr",
   "homepage": "https://github.com/qhzy1999/dsh-session-batch-delete#readme",
