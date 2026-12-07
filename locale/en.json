@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session batch delete",
+    "description": "Batch delete (or delete one at a time) sessions from the DeepSeek Harness sidebar, with a confirmation dialog and a five-second restore window. Deletion is refused while a session still has running work. Local, single-process use only."
+  }
+}

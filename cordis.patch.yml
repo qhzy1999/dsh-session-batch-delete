@@ -1,0 +1,10 @@
+# 会话删除 bundle 的 patch 层：把插件行插入 web profile 名册。
+#
+# node 半边（exports "."）运行在宿主进程，负责 /session-delete 本地清理路由；
+# package.json 里的 `dsh.client` 声明让浏览器半边（exports "./client"，由
+# /plugins/dsh-session-batch-delete/client.js 提供）在 Web GUI 中加载。
+#
+# 通过 profile bundle 层启用（package.json 的 `dsh.bundle.patch` 字段）。
+- insert:
+    - id: session-delete
+      name: "dsh-session-batch-delete"

@@ -1,0 +1,66 @@
+{
+  "name": "dsh-session-batch-delete",
+  "version": "0.1.0",
+  "description": "Batch delete (or delete one at a time) sessions from the DeepSeek Harness sidebar, with a confirmation dialog and a five-second restore window.",
+  "author": "sxr",
+  "homepage": "https://github.com/qhzy1999/dsh-session-batch-delete#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qhzy1999/dsh-session-batch-delete.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qhzy1999/dsh-session-batch-delete/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "session",
+    "batch",
+    "delete"
+  ],
+  "icon": "icon.svg",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2-rc.5 <0.3.0"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.2-rc.5": "compatible"
+      }
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ],
+      "platform": "web"
+    }
+  }
+}

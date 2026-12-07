@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "title": { "en": "sxr's DSH plugins", "zh": "sxr 的 DSH 插件" },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-batch-delete",
+      "title": { "en": "Session batch delete", "zh": "批量删除会话" },
+      "description": {
+        "en": "Batch delete (or delete one at a time) sessions from the DeepSeek Harness sidebar, with a confirmation dialog and a five-second restore window.",
+        "zh": "在 DeepSeek Harness 侧边栏批量（或单个）删除会话，带确认弹窗和 5 秒恢复窗口。"
+      },
+      "icon": "https://raw.githubusercontent.com/qhzy1999/dsh-session-batch-delete/main/icon.svg",
+      "author": "sxr",
+      "homepage": "https://github.com/qhzy1999/dsh-session-batch-delete#readme",
+      "repository": {
+        "url": "https://github.com/qhzy1999/dsh-session-batch-delete"
+      },
+      "metadata": {
+        "keywords": ["session", "delete", "batch"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796627584,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0" }
+        }
+      ]
+    }
+  ]
+}
