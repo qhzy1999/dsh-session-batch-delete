@@ -45,6 +45,17 @@ Adds **Delete session** and **Delete sessions…** to the DSH Web GUI, with conf
 4. 5 秒内点右下角 **恢复** 可批量撤销；运行中或等待中的会话不显示复选框（它们本就无法删除）。
    Click **Restore** within five seconds to undo all of them. Running or pending sessions show no checkbox (they cannot be deleted).
 
+### 会话清理中心 · Session cleanup center
+
+1. 工作区标题行 `⋯`（或右键）→ **会话清理中心**。
+   Workspace header `⋯` (or right-click) → **Session cleanup center**.
+2. 面板显示会话总占用体积、按工作区的体积分布，以及按体积排序的会话列表。
+   The panel shows the total session footprint, the per-workspace size breakdown, and a size-sorted session list.
+3. 「智能选择」可一键选中：N 天前的会话 / 空会话 / 最大的 N 个；也可手动勾选。
+   "Smart selection" picks in one click: sessions older than N days / empty sessions / the largest N; you can also tick them manually.
+4. 点 **删除** 后用同一套确认弹窗与 5 秒恢复窗口完成清理。
+   Click **Delete** to clean up through the same confirmation dialog and five-second restore window.
+
 ## 数据位置 · Storage
 
 - 会话日志：`<DSH_HOME>/sessions/<workspace>/<sessionId>`（默认 `DSH_HOME` 为 `~/.dsh`）
